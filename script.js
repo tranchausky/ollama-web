@@ -1544,7 +1544,7 @@ function getModelOptions() {
             return {
                 think: false,
                 options: {
-                    num_predict: 150,
+                    num_predict: -1,
                     num_ctx: 2048,
                     temperature: 0.3
                 }
@@ -1554,7 +1554,7 @@ function getModelOptions() {
             return {
                 think: true,
                 options: {
-                    num_predict: 1000,
+                    num_predict: -1,
                     num_ctx: 8192,
                     temperature: 0.7
                 }
@@ -1564,7 +1564,7 @@ function getModelOptions() {
             return {
                 think: false,
                 options: {
-                    num_predict: 400,
+                    num_predict: -1,
                     num_ctx: 4096,
                     temperature: 0.5
                 }
